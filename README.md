@@ -6,3 +6,4 @@ Welcome to my github.
 
 
 https://www.hexagonal.io
+https://www.linkedin.com/in/matheusbparanhos/
